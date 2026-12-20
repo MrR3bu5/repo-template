@@ -1,0 +1,5 @@
+* @MrR3bu5
+# Exceptions and pipeline changes are always owner-reviewed:
+/.trivyignore.yaml @MrR3bu5
+/.gitleaks.toml @MrR3bu5
+/.github/ @MrR3bu5

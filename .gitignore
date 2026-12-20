@@ -1,0 +1,38 @@
+# --- Secrets and local config (never commit) ---
+.env
+.env.*
+!.env.example
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+*.tfstate
+*.tfstate.*
+.terraform/
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+*.ovpn
+id_rsa*
+id_ed25519*
+wg*.conf
+!*.conf.example
+secrets/
+# --- Scanner output ---
+reports/
+*.sarif
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/extensions.json
+.idea/
+# --- Build ---
+node_modules/
+dist/
+build/
+__pycache__/
+*.pyc
+.venv/

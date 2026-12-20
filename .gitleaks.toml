@@ -1,0 +1,15 @@
+# gitleaks config: default rules + a reviewed allowlist for FALSE POSITIVES only.
+# A real secret is never allowlisted: rotate it, then remove it from history.
+title = "MrR3bu5 gitleaks config"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Documentation placeholders and examples"
+regexes = [
+  '''(?i)(example|placeholder|changeme|your[-_]?(token|key|password))''',
+]
+paths = [
+  '''(^|/)\.trivyignore\.yaml$''',
+]

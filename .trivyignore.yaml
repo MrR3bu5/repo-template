@@ -1,0 +1,22 @@
+# Approved security exceptions for the CI gate (Trivy).
+# Rules: every entry has a statement (why + compensating control + DefectDojo link) and an
+# expired_at date no more than 90 days out. Expired entries stop applying and the gate fails again.
+# DefectDojo still receives the full, unfiltered report.
+#
+# vulnerabilities:
+#   - id: CVE-0000-00000
+#     paths:
+#       - "package-lock.json"
+#     statement: "Not reachable: dev-only dependency. DD risk acceptance #0. Owner: MrR3bu5"
+#     expired_at: 2027-03-31
+#
+# misconfigurations:
+#   - id: DS-0002
+#     paths:
+#       - "Dockerfile"
+#     statement: "..."
+#     expired_at: 2027-03-31
+vulnerabilities: []
+misconfigurations: []
+secrets: []
+licenses: []
